@@ -1,0 +1,6 @@
+{
+  "name": "Ilupeju Campus Hub",
+  "description": "Unified community platform for Ilupeju students, featuring a student trader directory, class timetables, campus network advisor, hotspot ratings, and open / anonymous discussion boards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
